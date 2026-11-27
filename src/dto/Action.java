@@ -1,0 +1,18 @@
+package dto;
+
+import java.io.Serializable;
+
+public enum Action implements Serializable {
+    LOGIN,
+    GET_SALLES,
+    AJOUTER_SALLE,
+    MODIFIER_SALLE,
+    SUPPRIMER_SALLE,
+    GET_RESERVATIONS,
+    RECHERCHER_RESERVATIONS,
+    AJOUTER_RESERVATION,
+    MODIFIER_RESERVATION,
+    ANNULER_RESERVATION,
+    SUPPRIMER_RESERVATION,
+    GET_STATISTIQUES
+}
